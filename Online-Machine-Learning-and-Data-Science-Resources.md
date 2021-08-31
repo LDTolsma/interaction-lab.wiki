@@ -1,4 +1,4 @@
-The following is a collection of Machine Learning resources, the list is not excessive but can act as a starting point for projects. As with many new technologies, the implementation and its ramifications are not fully known. Make sure to do your due diligence when it to come vetting the data sets that underpin the technology you are using and possible unintended negative outcomes. 
+The following is a collection of Machine Learning resources with a focus on what is accessible to students, the list is not excessive but can act as a starting point for projects. As with many new technologies, the implementation and its ramifications are not fully known. Make sure to do your due diligence when it to come vetting the data sets that underpin the technology you are using and possible unintended negative outcomes. 
 
 ## To gain student access
  
